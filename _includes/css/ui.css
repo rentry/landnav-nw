@@ -19,7 +19,7 @@
   .section-head h2 { font-size: var(--step-3); }
   .section-head p { font-size: var(--step--2); color: var(--ink-subtle); }
 
-  /* Badge: the mint label in the hero ("Front-End Developer"). */
+  /* Badge: the label in the hero ("Front-End Developer"). */
   .badge {
     display: inline-block; padding: 0.25em 0.7em;
     background: var(--brand); color: var(--on-brand); border-radius: var(--radius-xs);
@@ -89,7 +89,7 @@
   .card--link { transition: transform var(--dur) var(--ease-out), box-shadow var(--dur) var(--ease-out); }
   .card--link:hover { transform: translateY(-4px); box-shadow: var(--shadow-l); }
 
-  /* Icon: inline SVG that takes the text colour. Icon in mint: add .icon--brand. */
+  /* Icon: inline SVG that takes the text colour. Icon in the brand colour: add .icon--brand. */
   .icon { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
   .icon--brand { color: var(--brand-ink); }
   .icon--fill, .icon .f { fill: currentColor; stroke: none; }

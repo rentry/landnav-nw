@@ -7,7 +7,7 @@
           note (small note beside the heading, grid only),
           items [{ title, text, icon, count, url, highlight }]
           icon: pen | code | target (or any file in _includes/icons), url: optional, the whole card links,
-          highlight: true sets the title in mint (the design does this on the first card).
+          highlight: true sets the title in secondary color (the design does this on the first card).
 {%- endcomment -%}
 {%- assign s = include.section -%}
 {%- assign sid = s.id | default: s.type -%}{%- if include.prefix %}{% assign sid = include.prefix | append: '-' | append: sid %}{% endif -%}

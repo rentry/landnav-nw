@@ -1,7 +1,7 @@
 {%- comment -%}
   Testimonials: what clients say.
   Variants:
-    tabs  one quote card at a time; the people underneath are tabs, with a mint bar that slides between them. The design.
+    tabs  one quote card at a time; the people underneath are tabs, with secondary color bar that slides between them. The design.
           Without JavaScript every quote shows as its own card and the row of people is hidden.
     grid  every quote in its own card, 1, 2 or 3 columns by screen width. Best for six quotes or more.
   Fields: heading, note, items [{ quote, name, role, company, company_url, rating (1 to 5, optional),
@@ -59,7 +59,7 @@
 {%- if tabbed and izar_tabs_js != true %}
 <script>
 /* Tabs: arrows, Home and End move between people; only the selected tab is in the tab order.
-   The mint bar is placed by CSS from --i and --n, so the script never measures the layout. */
+   The secondary color bar is placed by CSS from --i and --n, so the script never measures the layout. */
 document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('[data-tabs]').forEach(function(r){
 var t=[].slice.call(r.querySelectorAll('[role=tab]')),p=[].slice.call(r.querySelectorAll('.tst__card')),c=0;
 function go(i,f){c=i;t.forEach(function(e,j){e.setAttribute('aria-selected',j==i);e.tabIndex=j==i?0:-1;p[j].hidden=j!=i});
