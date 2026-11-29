@@ -14,8 +14,8 @@
 
     /* Text and lines */
     --ink: light-dark(var(--neutral-950), var(--neutral-100));
-    --ink-muted: light-dark(var(--neutral-800), var(--neutral-300));
-    --ink-subtle: light-dark(var(--neutral-700), var(--neutral-400));
+    --ink-muted: light-dark(var(--neutral-800), var(--neutral-200));
+    --ink-subtle: light-dark(var(--neutral-700), var(--neutral-300));
     --line: light-dark(var(--neutral-200), var(--neutral-850));
     --line-strong: light-dark(var(--neutral-400), var(--neutral-600));
     --field: light-dark(#ffffff, var(--neutral-900));
@@ -25,7 +25,7 @@
     --brand: light-dark(var(--primary-600), var(--primary-400)); /* fills: light text on them in light mode, dark in dark */
     --brand-hover: light-dark(var(--primary-700), var(--primary-300));
     --on-brand: light-dark(#ffffff, var(--neutral-950));
-    --brand-ink: light-dark(var(--primary-600), var(--primary-300)); /* brand text and links: 4.5:1 on every surface */
+    --brand-ink: light-dark(var(--primary-700), var(--primary-300)); /* brand text and links: 4.5:1 on every surface */
     --brand-ink-hover: light-dark(var(--primary-800), var(--primary-200));
     --brand-soft: light-dark(var(--primary-50), color-mix(in oklch, var(--primary-400) 12%, var(--neutral-950)));
 
@@ -34,8 +34,8 @@
     --on-highlight: var(--neutral-950);
 
     /* Status. Pair colour with an icon or text: brand and danger are both reds. */
-    --success: light-dark(var(--green-700), var(--green-300));
-    --success-soft: light-dark(var(--green-50), color-mix(in oklch, var(--green-400) 12%, var(--neutral-950)));
+    --success: light-dark(var(--secondary-700), var(--secondary-300));
+    --success-soft: light-dark(var(--secondary-50), color-mix(in oklch, var(--secondary-400) 12%, var(--neutral-950)));
     --danger: light-dark(var(--red-700), var(--red-300));
     --danger-soft: light-dark(var(--red-50), color-mix(in oklch, var(--red-400) 12%, var(--neutral-950)));
 
@@ -52,9 +52,9 @@
   .tone-default { --bg: var(--page); }
   .tone-band { --bg: var(--band); }
   .tone-secondary {
-    --bg: light-dark(var(--secondary-900), var(--secondary-700));
-    --surface: var(--secondary-800);
-    --surface-2: var(--secondary-800);
+    --bg: light-dark(var(--secondary-800), var(--secondary-700));
+    --surface: light-dark(var(--secondary-700), var(--secondary-800));
+    --surface-2: light-dark(var(--secondary-700), var(--secondary-800));
     --ink: var(--neutral-50);
     --ink-muted: var(--secondary-100);
     --ink-subtle: var(--secondary-200);
@@ -62,7 +62,7 @@
     --line-strong: var(--secondary-300);
     --brand: var(--neutral-50);
     --brand-hover: #ffffff;
-    --on-brand: var(--secondary-900);
+    --on-brand: var(--secondary-800);
     --brand-ink: var(--neutral-50);
     --brand-ink-hover: #ffffff;
     --focus: var(--neutral-50);
