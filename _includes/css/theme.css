@@ -5,67 +5,76 @@
   :root {
     color-scheme: light dark;
 
-    /* Surfaces. The page alternates between page and band, section by section, like the design. */
-    --page: light-dark(#f4f5f7, #222428);
-    --band: light-dark(#e9ebef, #292b30);
+    /* Surfaces. The page alternates between page and band, section by section, like the design.
+       Light mode is the logo cream; dark mode is the logo charcoal. */
+    --page: light-dark(var(--neutral-50), var(--neutral-950));
+    --band: light-dark(var(--neutral-100), var(--neutral-925));
     --bg: var(--page);
-    --surface: light-dark(#ffffff, #2f3237); /* cards */
-    --surface-2: light-dark(var(--graphite-100), #35383e); /* a card inside a card, tags, chips */
+    --surface: light-dark(#ffffff, var(--neutral-900)); /* cards */
+    --surface-2: light-dark(var(--neutral-100), var(--neutral-875)); /* a card inside a card, tags, chips */
 
     /* Text and lines */
-    --ink: light-dark(#1c1e22, #eceef1);
-    --ink-muted: light-dark(var(--graphite-800), var(--graphite-300));
-    --ink-subtle: light-dark(var(--graphite-700), var(--graphite-400));
-    --line: light-dark(var(--graphite-200), #3a3d43);
-    --line-strong: light-dark(var(--graphite-400), var(--graphite-600));
-    --field: light-dark(#ffffff, #2f3237);
-    --field-border: var(--graphite-500); /* 3:1 against fields in both modes (WCAG 1.4.11) */
+    --ink: light-dark(var(--neutral-950), var(--neutral-100));
+    --ink-muted: light-dark(var(--neutral-800), var(--neutral-300));
+    --ink-subtle: light-dark(var(--neutral-700), var(--neutral-400));
+    --line: light-dark(var(--neutral-200), var(--neutral-850));
+    --line-strong: light-dark(var(--neutral-400), var(--neutral-600));
+    --field: light-dark(#ffffff, var(--neutral-900));
+    --field-border: var(--neutral-500); /* 3:1 against fields in both modes (WCAG 1.4.11) */
 
-    /* Brand: mint. The badge, links, the main button, the active nav item, icons. */
-    --brand: light-dark(var(--mint-400), var(--mint-300)); /* fills: always dark text on them */
-    --brand-hover: light-dark(var(--mint-300), var(--mint-200));
-    --on-brand: light-dark(#1c1e22, #222428);
-    --brand-ink: light-dark(var(--mint-700), var(--mint-300)); /* mint text and links: 4.5:1 on every surface */
-    --brand-ink-hover: light-dark(var(--mint-800), var(--mint-200));
-    --brand-soft: light-dark(var(--mint-50), #23362f);
+    /* Brand: primary (green). Links, the main button, the active nav item, icons. */
+    --brand: light-dark(var(--primary-900), var(--primary-300)); /* fills: cream text in light mode, charcoal in dark */
+    --brand-hover: light-dark(var(--primary-800), var(--primary-200));
+    --on-brand: light-dark(var(--neutral-50), var(--neutral-950));
+    --brand-ink: light-dark(var(--primary-700), var(--primary-300)); /* brand text and links: 4.5:1 on every surface */
+    --brand-ink-hover: light-dark(var(--primary-800), var(--primary-200));
+    --brand-soft: light-dark(var(--primary-50), color-mix(in oklch, var(--primary-300) 12%, var(--neutral-950)));
 
-    /* Highlight: amber stars and marks. Always dark text on it. */
-    --highlight: var(--amber-400);
-    --on-highlight: #1c1e22;
+    /* Mark: secondary (red), the logo red in both modes. The nav bracket, the badge, small dots.
+       Lines and fills only, never body text or links. 3:1 against every surface (WCAG 1.4.11). */
+    --mark: var(--secondary-600);
+    --on-mark: var(--neutral-50); /* text on a red fill, like the logo's red band */
 
-    /* Status */
+    /* Highlight: tertiary stars and marks. Always dark text on it. */
+    --highlight: var(--tertiary-400);
+    --on-highlight: var(--neutral-950);
+
+    /* Status. Pair colour with an icon or text: mark and danger are both reds. */
     --success: var(--brand-ink);
     --success-soft: var(--brand-soft);
-    --danger: light-dark(var(--red-600), var(--red-400));
-    --danger-soft: light-dark(var(--red-50), #3a2022);
+    --danger: light-dark(var(--secondary-700), var(--secondary-300));
+    --danger-soft: light-dark(var(--secondary-50), color-mix(in oklch, var(--secondary-400) 12%, var(--neutral-950)));
 
     --focus: var(--brand-ink);
-    --shadow-near: light-dark(rgb(28 30 34 / 0.06), rgb(0 0 0 / 0.25));
-    --shadow-far: light-dark(rgb(28 30 34 / 0.12), rgb(0 0 0 / 0.5));
+    --shadow-near: light-dark(color-mix(in srgb, var(--neutral-950) 6%, transparent), rgb(0 0 0 / 0.25));
+    --shadow-far: light-dark(color-mix(in srgb, var(--neutral-950) 12%, transparent), rgb(0 0 0 / 0.5));
   }
 
   :root[data-theme='light'] { color-scheme: light; }
   :root[data-theme='dark'] { color-scheme: dark; }
 
   /* Section tones. Set `tone:` on a section; everything inside re-colours itself.
-     default and band alternate down the page. mint is a loud call to action, always dark text. */
+     default and band alternate down the page. secondary is a loud call to action in the logo red,
+     always cream text (one step darker than the logo red, so small text passes 4.5:1). */
   .tone-default { --bg: var(--page); }
   .tone-band { --bg: var(--band); }
-  .tone-mint {
-    --bg: var(--mint-400);
-    --surface: var(--mint-300);
-    --surface-2: var(--mint-300);
-    --ink: #222428;
-    --ink-muted: var(--mint-950);
-    --ink-subtle: var(--mint-950);
-    --line: var(--mint-600);
-    --line-strong: #222428;
-    --brand: #222428;
-    --brand-hover: #000000;
-    --on-brand: var(--mint-300);
-    --brand-ink: #222428;
-    --brand-ink-hover: #000000;
-    --focus: #222428;
+  .tone-secondary {
+    --bg: var(--secondary-700);
+    --surface: var(--secondary-800);
+    --surface-2: var(--secondary-800);
+    --ink: var(--neutral-50);
+    --ink-muted: var(--secondary-100);
+    --ink-subtle: var(--secondary-100);
+    --line: var(--secondary-600);
+    --line-strong: var(--secondary-300);
+    --brand: var(--neutral-50);
+    --brand-hover: #ffffff;
+    --on-brand: var(--secondary-700);
+    --brand-ink: var(--neutral-50);
+    --brand-ink-hover: #ffffff;
+    --mark: var(--neutral-50);
+    --on-mark: var(--secondary-700);
+    --focus: var(--neutral-50);
   }
   [class*='tone-'] { background-color: var(--bg); color: var(--ink); }
 }
