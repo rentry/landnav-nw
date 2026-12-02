@@ -1,31 +1,32 @@
 /* Colour scales (50 lightest to 950 darkest). Sections never use these directly: they use the names in theme.css.
-   Scales are named by role, not hue, so trying a new palette means changing only the values below. */
+   Scales are named by role, not hue, so trying a new palette means changing only the values below.
+   Currently the logo palette from the LANDNAV NW brand sheet: green, red, cream and charcoal. */
 @layer tokens {
   :root {
-    /* primary: Brand: badge, links, buttons, active nav, icons. Currently scarlet (#cb2f43 = 600, coral #f58e84 = 400) */
-    --primary-50: #fff2f0;
-    --primary-100: #ffe2df;
-    --primary-200: #ffc8c3;
-    --primary-300: #ffaba2;
-    --primary-400: #f58e84;
-    --primary-500: #e45c5c;
-    --primary-600: #cb2f43;
-    --primary-700: #a62534;
-    --primary-800: #811c26;
-    --primary-900: #5f191d;
-    --primary-950: #401313;
-    /* secondary: Second brand colour: success and the secondary section tone. Currently dusky green (#004f46 = 800) */
-    --secondary-50: #ebf9f6;
-    --secondary-100: #d3efe9;
-    --secondary-200: #b1e0d7;
-    --secondary-300: #87cabe;
-    --secondary-400: #5cb0a2;
-    --secondary-500: #379587;
-    --secondary-600: #0e7a6d;
-    --secondary-700: #026359;
-    --secondary-800: #004f46;
-    --secondary-900: #013932;
-    --secondary-950: #032521;
+    /* primary: Brand: links, buttons, active nav, icons, success. Currently the logo green (#1e352f = 900) */
+    --primary-50: #edf8f5;
+    --primary-100: #d9efe9;
+    --primary-200: #b9e2d6;
+    --primary-300: #95cbbc;
+    --primary-400: #72b0a0;
+    --primary-500: #559484;
+    --primary-600: #3e786a;
+    --primary-700: #2e6054;
+    --primary-800: #264a41;
+    --primary-900: #1e352f;
+    --primary-950: #12231f;
+    /* secondary: Mark: the logo bracket, the badge, the loud section tone, errors. Currently the logo red (#c82828 = 600) */
+    --secondary-50: #fff2f0;
+    --secondary-100: #ffe2df;
+    --secondary-200: #ffc8c3;
+    --secondary-300: #f8a59c;
+    --secondary-400: #f07f76;
+    --secondary-500: #e15249;
+    --secondary-600: #c82828;
+    --secondary-700: #a51f1e;
+    --secondary-800: #831a18;
+    --secondary-900: #621513;
+    --secondary-950: #430f0d;
     /* tertiary: Highlight: stars and marks, always dark text on it. Currently citrine (#b09f36 = 400) */
     --tertiary-50: #faf7e8;
     --tertiary-100: #f3eecc;
@@ -38,32 +39,20 @@
     --tertiary-800: #4e4612;
     --tertiary-900: #39330e;
     --tertiary-950: #262209;
-    /* neutral: Pages, cards, text, lines. Currently deep slate olive (#253122 = 950) */
-    --neutral-50: #f5f8f4;
-    --neutral-100: #e8ede6;
-    --neutral-200: #d4dcd2;
-    --neutral-300: #bbc4b8;
-    --neutral-400: #9da89a;
-    --neutral-500: #838f80;
-    --neutral-600: #697666;
-    --neutral-700: #525f4f;
-    --neutral-800: #455141;
-    --neutral-850: #3d4a3a;
-    --neutral-875: #384435;
-    --neutral-900: #323f2f;
-    --neutral-925: #2c3829;
-    --neutral-950: #253122;
-    /* red: Errors only */
-    --red-50: #fef4f3;
-    --red-100: #ffe4e1;
-    --red-200: #fecbc6;
-    --red-300: #fea69e;
-    --red-400: #fe736c;
-    --red-500: #e35350;
-    --red-600: #c53637;
-    --red-700: #a42226;
-    --red-800: #820f17;
-    --red-900: #610009;
-    --red-950: #3e0004;
+    /* neutral: Pages, cards, text, lines. Warm cream at the light end (#f2efe9 = 50), the logo charcoal at the dark end (#1a1d1e = 950) */
+    --neutral-50: #f2efe9;
+    --neutral-100: #e7e3dc;
+    --neutral-200: #d6d2cb;
+    --neutral-300: #bebab4;
+    --neutral-400: #a19e9a;
+    --neutral-500: #818687;
+    --neutral-600: #6a6e70;
+    --neutral-700: #535759;
+    --neutral-800: #3f4345;
+    --neutral-850: #363a3b;
+    --neutral-875: #303435;
+    --neutral-900: #2b2f30;
+    --neutral-925: #232728;
+    --neutral-950: #1a1d1e;
   }
 }

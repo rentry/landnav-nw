@@ -32,7 +32,7 @@
   .hero__chip--right { right: -3%; top: 66%; }
   .hero__dot { position: absolute; border-radius: var(--radius-round); }
   .hero__dot--a { width: 0.9rem; height: 0.9rem; right: 9%; top: 6%; background: var(--surface-2); }
-  .hero__dot--b { width: 0.4rem; height: 0.4rem; right: -6%; top: 46%; background: var(--brand); }
+  .hero__dot--b { width: 0.4rem; height: 0.4rem; right: -6%; top: 46%; background: var(--mark); }
 
   @media (min-width: 60em) {
     .sec-hero--portrait { padding-block: var(--space-l) 0; }
