@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- comment -%}
-  A project page. Front matter: title, summary, client, year, role, tags, url (optional "Visit site" link),
+  An event page. Front matter: title, summary, status (upcoming or past), client, year, role, tags, url (optional "Visit site" link),
   site_url (optional "Visit site" link; not `url`, which Jekyll reserves for the page's own address),
   image (the large picture), gallery (optional list of images, same shape as image). The text below the front matter is the write-up.
   "Next project" is the next one by `order`, wrapping round to the first.
@@ -23,6 +23,7 @@ layout: default
         {%- if page.year %}<div><dt>{{ site.data.strings.year | default: 'Year' }}</dt><dd>{{ page.year }}</dd></div>{% endif %}
         {%- if page.role %}<div><dt>{{ site.data.strings.role | default: 'Role' }}</dt><dd>{{ page.role }}</dd></div>{% endif %}
         {%- if page.tags.size > 0 %}<div><dt>{{ site.data.strings.stack | default: 'Stack' }}</dt><dd><ul class="tags">{% for t in page.tags %}<li class="tag">{{ t }}</li>{% endfor %}</ul></dd></div>{% endif %}
+        {%- if page.status %}<div><dt>{{ site.data.strings.status | default: 'Status' }}</dt><dd><ul class="tags">{% include event-status.html status=page.status %}</ul></dd></div>{% endif %}
       </dl>
       {%- if page.site_url %}<a class="cmd project__visit" href="{{ page.site_url }}" rel="noopener">{{ site.data.strings.visit_site | default: 'Visit site' }} <span aria-hidden="true">↗</span></a>{% endif %}
     </div>

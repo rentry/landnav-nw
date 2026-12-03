@@ -1,16 +1,16 @@
 ---
 layout: page
 title: Events
-description: Selected projects by Daniel Stephan, freelance front-end developer and designer, from dashboards to landing pages.
+description: Scheduled and past training events, seminars, and other adventures.
 permalink: /events/
 sections:
   - type: page-header
-    badge: Selected work
+    badge: In the field
     heading: Events
-    text: A few of the sites and apps I've designed and built, and what each one needed.
+    text: Upcoming and past training events, seminars, and other notable adventures.
   - type: events
     variant: grid
     tone: default
     show: all
-    footnote: '\* Some projects aren''t public because of NDAs. If you''d like to see more, [contact me](/contact/).'
+    footnote: '\* Some private events or partnerships may not be shown here. For more information about private events, [contact me](/contact/).'
 ---

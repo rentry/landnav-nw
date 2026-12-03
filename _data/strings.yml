@@ -42,12 +42,16 @@ nothing_here: "Nothing here yet."   # a list with no items
 
 # --- Events and projects ------------------------------------------------------
 all_events: "All events"            # back link on a project
+status: "Status"                  # label above the status on an event page
+status_upcoming: "Upcoming"        # status tag, green
+status_past: "Past"                # status tag, red
+status_tbd: "TBD"                  # status tag, yellow: date not set yet
 projects: "Projects"              # hidden heading of the projects list
 next_project: "Next project"
-client: "Client"
+client: "Partner"                      # after the name of a project client: "Finaco, Partner"
 year: "Year"
-role: "Role"
-stack: "Stack"
+role: "Skills"
+stack: "Location"
 visit_site: "Visit site"
 clients: "Clients"                # hidden heading of the logos section
 award_for: "for"                  # "Site of the Year for Finaco"

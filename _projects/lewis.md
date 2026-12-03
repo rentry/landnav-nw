@@ -1,9 +1,10 @@
 ---
-title: Lewis
-summary: A bold website for a creativity studio.
-tags: [Javascript, PHP]
-year: 2017
-client: Lewis Creativity Studio
+title: Trailkeepers of Oregon Land Nav Workshop
+summary: Land navigation training for TKO Wilderness Ambassadors
+status: upcoming   # upcoming, past or TBD (or any word): the coloured label on the card and page
+tags: [Silver Falls State Park]
+year: 2027
+client: Trailkeepers of Oregon
 order: 1
 featured: true
 image:
@@ -13,8 +14,8 @@ image:
   width: 710
   height: 709
   alt: The Lewis Creativity Studio home page, with a copper 3D sphere beside the studio name
-role: Design, front-end, back-end
-description: A bold website for a creativity studio.
+role: Map, compass, GPS
+description: Land navigation training for TKO Wilderness Ambassadors
 ---
 Lewis is a small studio that makes brand films and campaigns. They wanted a website that felt as bold as their work, not a template with a logo on it.
 
