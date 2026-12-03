@@ -40,8 +40,8 @@ author_bio: "A freelance front-end developer and designer who builds fast, simpl
 say_hello: "Say hello"
 nothing_here: "Nothing here yet."   # a list with no items
 
-# --- Works and projects ------------------------------------------------------
-all_works: "All works"            # back link on a project
+# --- Events and projects ------------------------------------------------------
+all_events: "All events"            # back link on a project
 projects: "Projects"              # hidden heading of the projects list
 next_project: "Next project"
 client: "Client"
@@ -68,9 +68,9 @@ testimonials: "Testimonials"      # screen-reader name of the row of people
 rating: "rating"                  # after the number: "5.0 rating"
 
 # --- 404 and thank-you pages -------------------------------------------------
-not_found_title: "Nothing here."
-not_found_title_2: "Not even the code."
-not_found: "That page doesn't exist, or it has moved."
+not_found_title: "Well, that's ironic..."
+not_found_title_2: "we're lost!"
+not_found: "Let's find our way back home."
 back_home: "Back to the home page"
 demo_notice: "This is the theme demo, so nothing was sent. Thanks for trying the form!"
 

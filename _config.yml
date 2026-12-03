@@ -30,8 +30,8 @@ izar:
     - label: Services
       url: /#services
       also: [/]
-    - label: Works
-      url: /works/
+    - label: Events
+      url: /events/
     - label: Notes
       url: /notes/
     - label: Contact
@@ -70,9 +70,9 @@ izar:
   #         | formspree (needs endpoint, from formspree.io)
   #         | demo (sends nothing: for trying the theme)
   form:
-    provider: demo
-    subject: New message from your website
-    # access_key: your-web3forms-key
+    provider: web3forms
+    subject: New message from LandNav NW website
+    access_key: 196951d8-20df-4f3b-bdcc-fee395877d33
     # endpoint: https://formspree.io/f/your-id
 
   # ── Look and feel ──────────────────────────────────────────────────────────
@@ -91,7 +91,7 @@ izar:
 collections:
   projects:
     output: true
-    permalink: /works/:name/
+    permalink: /events/:name/
 
 # Notes (the blog): one Markdown file each in _posts/, named YYYY-MM-DD-title.md.
 permalink: /notes/:title/
@@ -102,7 +102,7 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: post, css: [post] }
   - scope: { path: "", type: projects }
-    values: { layout: project, css: [project, sections/works], seo: { type: CreativeWork } }
+    values: { layout: project, css: [project, sections/events], seo: { type: CreativeWork } }
   - scope: { path: "" }
     values: { image: /assets/img/og.png }
 

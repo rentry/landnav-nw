@@ -8,6 +8,17 @@
   src: url('{{ "/assets/fonts/jetbrains-mono-latin-wght.woff2" | relative_url }}') format('woff2');
 }
 
+/* Troughline – Headings only (h1, h2). */
+
+@font-face {
+  font-family: 'Troughline';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  size-adjust: 105%;
+  src: url('{{ "/assets/fonts/troughline.woff2" | relative_url }}') format('woff2');
+}
+
 /* Fallbacks scaled to JetBrains Mono's metrics: every letter 0.6em wide, ascent 1.02em, descent 0.3em.
    Monospace fonts differ only in width, so matching the width keeps every line break, and nothing shifts when the font arrives.
    Each is used only if it's on the visitor's device: Consolas (Windows), Menlo (Mac), DejaVu Sans Mono (Linux),
