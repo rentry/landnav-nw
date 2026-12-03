@@ -11,7 +11,7 @@
     --band: light-dark(var(--neutral-100), var(--neutral-925));
     --bg: var(--page);
     --surface: light-dark(#ffffff, var(--neutral-900)); /* cards */
-    --surface-2: light-dark(var(--neutral-100), var(--neutral-875)); /* a card inside a card, tags, chips */
+    --surface-2: light-dark(var(--neutral-100), var(--neutral-875)); /* a card inside a card, chips */
 
     /* Text and lines */
     --ink: light-dark(var(--neutral-950), var(--neutral-100));
@@ -21,6 +21,11 @@
     --line-strong: light-dark(var(--neutral-400), var(--neutral-600));
     --field: light-dark(#ffffff, var(--neutral-900));
     --field-border: var(--neutral-500); /* 3:1 against fields in both modes (WCAG 1.4.11) */
+
+    /* Tags: the small grey labels. In dark mode a fill alone is lost on a card, so they get a thin outline too. */
+    --tag: light-dark(var(--neutral-100), var(--neutral-800));
+    --tag-edge: light-dark(transparent, var(--neutral-600)); /* 2.6:1 against a dark card, so the label's shape shows */
+    --on-tag: light-dark(var(--neutral-800), var(--neutral-100));
 
     /* Brand: primary (green). Links, the main button, the active nav item, icons. */
     --brand: light-dark(var(--primary-900), var(--primary-300)); /* fills: cream text in light mode, charcoal in dark */
@@ -74,6 +79,9 @@
     --brand-ink-hover: #ffffff;
     --mark: var(--neutral-50);
     --on-mark: var(--secondary-700);
+    --tag: var(--secondary-800);
+    --tag-edge: transparent;
+    --on-tag: var(--secondary-100);
     --focus: var(--neutral-50);
   }
   [class*='tone-'] { background-color: var(--bg); color: var(--ink); }

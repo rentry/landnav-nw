@@ -2,9 +2,6 @@
   Site footer, on every page: a closing call to action with contact details and links, then a bar with the logo and profiles.
   All text comes from izar: in _config.yml (name, email, address, nav, social, footer). Anything left out is simply not shown.
 {%- endcomment -%}
-{%- assign name = site.izar.name | default: site.title -%}
-{%- assign name_first = name | split: ' ' | first -%}
-{%- assign name_rest = name | remove_first: name_first | strip -%}
 {%- assign f = site.izar.footer -%}
 {%- assign has_info = false -%}
 {%- if site.izar.address or site.izar.email or site.izar.nav.size > 0 -%}{%- assign has_info = true -%}{%- endif -%}
@@ -44,7 +41,7 @@
       {%- endif %}
     </div>
     <div class="site-footer__bar">
-      <a class="site-logo" href="{{ '/' | relative_url }}"><strong>{{ name_first }}</strong>{% if name_rest != '' %} {{ name_rest }}{% endif %}</a>
+      <a class="site-logo" href="{{ '/' | relative_url }}">{% include logo.html %}</a>
       <p class="site-footer__legal">© {{ site.time | date: '%Y' }} {{ site.data.strings.all_rights_reserved | default: 'All rights reserved' }}</p>
       {%- if site.izar.social.size > 0 %}
       <p class="site-footer__credit">{{ site.data.strings.made_by_humans | default: 'Proudly made by humans (not AI)' }}</p>

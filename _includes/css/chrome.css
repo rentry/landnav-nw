@@ -15,9 +15,36 @@
     backdrop-filter: blur(8px);
   }
   .site-header__inner { display: flex; align-items: center; gap: var(--space-m); min-height: var(--header-height); }
-  .site-logo { font-family: var(--font-sans); font-size: var(--step-0); color: var(--ink); text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
-  .site-logo strong { font-weight: 700; }
+  /* Logo (logo.html): the SVG takes its colours from the theme, so it flips with light and dark mode.
+     Letters: the text colour. Bracket and NW: the logo red. Set the size with --logo-height; the width follows. */
+  .site-logo {
+    --logo-height: clamp(1.75rem, 1.45rem + 1vw, 2.25rem);
+    --trail-weight: 2px;
+    --trail-dash: 6px;
+    --trail-gap: 4px;
+    position: relative; display: inline-flex; flex: none;
+    color: var(--ink); text-decoration: none;
+    translate: 0 -12%; /* optical centring: the bracket sits above the letters, so nudge the letters onto the header's centre line */
+  }
   .site-logo:hover { color: var(--ink); }
+  .logo { display: block; height: var(--logo-height); width: auto; aspect-ratio: 326.54 / 54.9; overflow: visible; }
+  .logo__word { fill: currentColor; }
+  .logo__mark { fill: var(--mark); }
+
+  /* The trail: on hover or keyboard focus, a dashed red route draws in under the letters (L to V, not the raised NW),
+     then marches left to right like a hiker on a map. Reduced motion (base.css): it simply appears, still. */
+  .site-logo::after {
+    content: ''; position: absolute; pointer-events: none;
+    left: 4.69%; right: 15.12%; top: calc(100% + var(--logo-height) * 0.16); height: var(--trail-weight);
+    background: linear-gradient(90deg, var(--mark) var(--trail-dash), transparent 0) 0 0 / calc(var(--trail-dash) + var(--trail-gap)) 100% repeat-x;
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path var(--dur-reveal) var(--ease-out);
+  }
+  .site-logo:hover::after, .site-logo:focus-visible::after {
+    clip-path: inset(0);
+    animation: logo-trail 0.6s linear infinite;
+  }
+  @keyframes logo-trail { to { background-position-x: calc(var(--trail-dash) + var(--trail-gap)); } }
   .site-nav ul, .site-menu__panel ul, .site-header__social { list-style: none; padding: 0; }
   .site-nav { display: none; }
   .site-nav ul { display: flex; gap: var(--space-l); }

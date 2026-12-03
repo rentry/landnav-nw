@@ -1,10 +1,7 @@
 {%- comment -%}
-  Site header: your name, the nav from izar.nav, profile links, the light/dark switch (izar.theme_switch), and on phones a menu button.
+  Site header: the logo (logo.html), the nav from izar.nav, profile links, the light/dark switch (izar.theme_switch), and on phones a menu button.
   The phone menu is a <details> element, so it needs no script.
 {%- endcomment -%}
-{%- assign name = site.izar.name | default: site.title -%}
-{%- assign name_first = name | split: ' ' | first -%}
-{%- assign name_rest = name | remove_first: name_first | strip -%}
 {%- capture links -%}
   {%- for item in site.izar.nav -%}
     {%- include url.html url=item.url -%}
@@ -20,7 +17,7 @@
 {%- endcapture -%}
 <header class="site-header">
   <div class="wrap site-header__inner">
-    <a class="site-logo" href="{{ '/' | relative_url }}"><strong>{{ name_first }}</strong>{% if name_rest != '' %} {{ name_rest }}{% endif %}</a>
+    <a class="site-logo" href="{{ '/' | relative_url }}">{% include logo.html %}</a>
     <nav class="site-nav" aria-label="{{ site.data.strings.nav | default: 'Main' }}"><ul role="list">{{ links }}</ul></nav>
     <ul class="site-header__social" role="list">
       {%- for p in site.izar.social %}{% if p.show_in_header %}
