@@ -8,14 +8,15 @@
   src: url('{{ "/assets/fonts/jetbrains-mono-latin-wght.woff2" | relative_url }}') format('woff2');
 }
 
-/* Architects Daughter (OFL, assets/fonts/OFL-architects-daughter.txt). One weight (400), Latin subset. Headings only (h1, h2). */
+/* Troughline – Headings only (h1, h2). */
+
 @font-face {
-  font-family: 'Architects Daughter';
+  font-family: 'Troughline';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
   size-adjust: 105%;
-  src: url('{{ "/assets/fonts/architects-daughter-latin-400-normal.woff2" | relative_url }}') format('woff2');
+  src: url('{{ "/assets/fonts/troughline.woff2" | relative_url }}') format('woff2');
 }
 
 /* Fallbacks scaled to JetBrains Mono's metrics: every letter 0.6em wide, ascent 1.02em, descent 0.3em.

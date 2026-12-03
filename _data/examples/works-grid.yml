@@ -1,11 +1,11 @@
-- type: works
+- type: events
   variant: grid
   tone: default
-  heading: Latest Works
+  heading: Latest events
   note: Perfect solutions for digital experience
   limit: 4
   items: [lewis, finaco, focus]
   link:
     label: All projects
-    url: /works/
+    url: /events/
   footnote: '\* Some projects aren''t public because of NDAs. If you''d like to see more, [contact me](/contact/).'

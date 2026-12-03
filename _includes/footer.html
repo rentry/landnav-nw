@@ -15,7 +15,7 @@
         <h2 class="site-footer__title" id="footer-title">{{ f.heading | default: site.data.strings.footer_heading | default: "Let's make something amazing together." }}</h2>
         {%- if f.action.url %}
         {%- include url.html url=f.action.url %}
-        <p class="site-footer__action">{{ f.action.before | default: site.data.strings.footer_start_by | default: 'Start by' }} <a class="cmd" href="{{ href }}">{{ f.action.label | default: site.data.strings.footer_say_hi | default: 'saying hi' }}</a></p>
+        <p class="site-footer__action">{{ f.action.before | default: site.data.strings.footer_start_by | default: 'Start by' }} <a class="cmd" href="{{ href }}">{{ f.action.label | default: site.data.strings.footer_say_hi | default: 'saying hi' }}</a>.</p>
         {%- endif %}
       </div>
       {%- if has_info %}

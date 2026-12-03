@@ -2,7 +2,7 @@
 @layer sections {
   .site-footer { background: var(--band); padding-block: var(--section-space) var(--space-l); }
   .site-footer__call { display: grid; gap: var(--space-xl); }
-  .site-footer__title { font-size: var(--step-4); font-weight: var(--weight-body); max-width: 14em; }
+  .site-footer__title { font-size: var(--step-5); font-weight: var(--weight-body); max-width: 14em; }
   .site-footer__action { margin-top: var(--space-xs); font-family: var(--font-mono); font-size: var(--step-4); line-height: var(--leading-snug); color: var(--ink); }
   .site-footer__action .cmd { text-transform: none; letter-spacing: inherit; font-size: inherit; font-weight: inherit; color: var(--brand-ink); text-decoration: underline; text-decoration-color: var(--brand-ink); text-underline-offset: 0.2em; }
   .site-footer__info { display: grid; gap: var(--space-xs); align-content: start; }

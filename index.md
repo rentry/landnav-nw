@@ -3,7 +3,7 @@
 # Copy more from /blocks/, delete what you don't need, or add `hidden: true` to switch one off.
 layout: home
 title: LANDNAV NW
-description: A land navigation school designed to empower people to rediscover the joy and freedom of self-reliant wayfinding.
+description: A land navigation training program designed to empower people to rediscover the joy and freedom of self-reliant wayfinding.
 sections:
   - type: hero
     variant: portrait
@@ -40,7 +40,7 @@ sections:
     variant: intro
     tone: band
     eyebrow: Introduce
-    heading: I'm Ryan.
+    heading: "I&#39;m Ryan."
     lead: Add description here.
     text: |
       Since beginning my journey as a freelance designer nearly 8 years ago, I've done remote work for agencies, consulted for startups, and collaborated with talented people to create digital products for both business and consumer use. I'm quietly confident, naturally curious, and perpetually working on improving my chopstick dexterity.
@@ -62,6 +62,7 @@ sections:
     variant: grid
     tone: band
     heading: Clients I have worked with
+    hidden: true
     hide_heading: true
     items:
       - { name: Northwind Labs, image: /assets/img/clients/northwind.svg, width: 133, height: 48 }
@@ -71,19 +72,20 @@ sections:
       - { name: Orbit, image: /assets/img/clients/orbit.svg, width: 121, height: 48 }
       - { name: Pinecone Coffee, image: /assets/img/clients/pinecone.svg, width: 123, height: 48 }
       - { name: Halo Studio, image: /assets/img/clients/halo.svg, width: 95, height: 48 }
-  - type: works
+  - type: events
     variant: staggered
     tone: default
-    heading: Latest Works
+    heading: Events
     note: Perfect solutions for digital experience
     limit: 3
     link:
       label: All projects
-      url: /works/
+      url: /events/
     footnote: '\* Some projects aren''t public because of NDAs. If you''d like to see more, [contact me](/contact/).'
   - type: testimonials
     variant: tabs
     tone: band
+    hidden: true
     heading: Testimonials
     note: What clients say about me
     items:
@@ -110,6 +112,7 @@ sections:
         avatar: { src: /assets/img/people/logan-73.webp, width: 73, height: 73 }
   - type: awards
     variant: list
+    hidden: true
     heading: Awards
     note: How to make my projects become valuable
     years:

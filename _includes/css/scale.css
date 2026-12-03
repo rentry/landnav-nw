@@ -6,7 +6,7 @@
        Long reading (blog posts, quotes) uses the system sans, which is easier on the eye over many lines. */
     --font-mono: 'JetBrains Mono', 'JetBrains Mono Consolas', 'JetBrains Mono Menlo', 'JetBrains Mono DejaVu', 'JetBrains Mono Android', 'JetBrains Mono Courier', monospace;
     --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-    --font-display: 'Architects Daughter', var(--font-mono);
+    --font-display: 'Troughline', var(--font-mono);
     --font-body: var(--font-mono);
 
     /* Type scale. A monospace font runs wide, so steps are smaller than in a sans theme. */
