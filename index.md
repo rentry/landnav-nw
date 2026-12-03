@@ -39,7 +39,7 @@ sections:
   - type: services
     variant: intro
     tone: band
-    eyebrow: Introduce
+    eyebrow: Your instructor
     heading: "I&#39;m Ryan."
     lead: Add description here.
     text: |
