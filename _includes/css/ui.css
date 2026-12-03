@@ -16,7 +16,7 @@
 
   /* Section head: a heading with a small muted note beside it ("Testimonials   What clients say"). */
   .section-head { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--space-l); row-gap: var(--space-3xs); }
-  .section-head h2 { font-size: var(--step-6); }
+  .section-head h2 { font-size: var(--step-5); }
   .section-head p { font-size: var(--step--2); color: var(--ink-subtle); }
 
   /* Badge: the red label in the hero, like the logo's red band ("Front-End Developer"). */

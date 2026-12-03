@@ -11,12 +11,12 @@
 /* Troughline – Headings only (h1, h2). */
 
 @font-face {
-  font-family: 'Troughline';
+  font-family: 'Permanent Marker';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
   size-adjust: 105%;
-  src: url('{{ "/assets/fonts/troughline.woff2" | relative_url }}') format('woff2');
+  src: url('{{ "/assets/fonts/permanent-marker.woff2" | relative_url }}') format('woff2');
 }
 
 /* Fallbacks scaled to JetBrains Mono's metrics: every letter 0.6em wide, ascent 1.02em, descent 0.3em.
