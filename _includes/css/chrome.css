@@ -31,12 +31,12 @@
   .logo__word { fill: currentColor; }
   .logo__mark { fill: var(--mark); }
 
-  /* The trail: on hover or keyboard focus, a dashed red route draws in under the letters (L to V, not the raised NW),
+  /* The trail: on hover or keyboard focus, a dashed green route draws in under the letters (L to V, not the raised NW),
      then marches left to right like a hiker on a map. Reduced motion (base.css): it simply appears, still. */
   .site-logo::after {
     content: ''; position: absolute; pointer-events: none;
     left: 4.69%; right: 15.12%; top: calc(100% + var(--logo-height) * 0.16); height: var(--trail-weight);
-    background: linear-gradient(90deg, var(--mark) var(--trail-dash), transparent 0) 0 0 / calc(var(--trail-dash) + var(--trail-gap)) 100% repeat-x;
+    background: linear-gradient(90deg, var(--brand-ink) var(--trail-dash), transparent 0) 0 0 / calc(var(--trail-dash) + var(--trail-gap)) 100% repeat-x;
     clip-path: inset(0 100% 0 0);
     transition: clip-path var(--dur-reveal) var(--ease-out);
   }
