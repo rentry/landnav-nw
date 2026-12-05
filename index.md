@@ -41,23 +41,23 @@ sections:
     tone: band
     eyebrow: Your instructor
     heading: "I&#39;m Ryan."
-    lead: Add description here.
+    lead: I served as a land navigation instructor on a search and rescue team. Now I'm offering my training to you.
     text: |
-      Since beginning my journey as a freelance designer nearly 8 years ago, I've done remote work for agencies, consulted for startups, and collaborated with talented people to create digital products for both business and consumer use. I'm quietly confident, naturally curious, and perpetually working on improving my chopstick dexterity.
+      Technology has taken over so much our lives, we're more likely to <em>be</em> tracked than follow a track of our own. I want to help people change that by reconnecting with our shared, ancestral ability to navigate independently with a few simple tools. Bringing my experience as a search and rescue instructor, I'll show you how to find your way when your screen goes dark. Although my approach emphasizes the use of analog tools, I have nearly 20 years of experience teaching GPS navigation to a variety of age groups, and I hold a graduate certificate in Geographic Information Science from Oregon State University. I can help you take advantage of GPS without becoming dependent on it.
     items:
-      - title: Design
-        text: Create digital products and unique ideas
-        icon: pen
-        count: 20 projects
-        highlight: true
-      - title: Front-End
-        text: Bring them to life with super smooth code
-        icon: code
-        count: 40 projects
-      - title: SEO
-        text: Boost your business with SEO optimized sites
-        icon: target
-        count: 10 projects
+      - title: Map
+        text: The foundational tool of land nav. I'll show you how to read different types of maps, understand topography, find your position, and intepret coordinate systems, projections, and scales.
+        icon: /assets/img/hero/map.svg
+        count:
+        highlight: false
+      - title: Compass
+        text: The simple, powerful, indispensable navigation tool. The compass harnesses the Earth's magnetic field to help us find our way. Used  with a map — and your own skill — you can find your way almost anywhere. I'll show you how.
+        icon: /assets/img/hero/compass.svg
+        count:
+      - title: GPS
+        text: While my program emphasizes map and compass navigation, I can show you how to get the most out of your GPS device or app, while learning to be less dependent on its precious battery life.
+        icon: /assets/img/hero/gps.svg
+        count:
   - type: logos
     variant: grid
     tone: band
@@ -76,7 +76,7 @@ sections:
     variant: staggered
     tone: default
     heading: Events
-    note: Perfect solutions for digital experience
+    note: Upcoming and recent training events, workshops, and more
     limit: 3
     link:
       label: All projects

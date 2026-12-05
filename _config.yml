@@ -40,20 +40,13 @@ izar:
   # ── Profiles ───────────────────────────────────────────────────────────────
   # icon: github | x | linkedin | dribbble | mail. show_in_header: also shows the link in the header.
   social:
-    - label: Twitter
-      icon: x
-      url: https://x.com/
-      show_in_header: true
-    - label: GitHub
-      icon: github
-      url: https://github.com/
+    - label: Bluesky
+      icon: bluesky
+      url: https://bsky.app/profile/landnavnw.bsky.social
       show_in_header: true
     - label: LinkedIn
       icon: linkedin
-      url: https://www.linkedin.com/
-    - label: Dribbble
-      icon: dribbble
-      url: https://dribbble.com/
+      url: https://www.linkedin.com/in/brentryanjohnson/
 
   # ── Footer ─────────────────────────────────────────────────────────────────
   # The closing call to action at the top of the footer, on every page.

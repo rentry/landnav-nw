@@ -6,7 +6,8 @@
   Fields: eyebrow, heading, lead (the italic line, intro only), text (markdown, intro only),
           note (small note beside the heading, grid only),
           items [{ title, text, icon, count, url, highlight }]
-          icon: pen | code | target (or any file in _includes/icons), url: optional, the whole card links,
+          icon: pen | code | target (or any file in _includes/icons), or a path to a one-colour SVG file
+                (like the hero chips: /assets/img/hero/map.svg), url: optional, the whole card links,
           highlight: true sets the title in secondary color (the design does this on the first card).
 {%- endcomment -%}
 {%- assign s = include.section -%}
@@ -19,7 +20,9 @@
     <div class="svc__list">
       {%- for it in s.items %}
       <article class="card svc__card{% if it.url %} card--link{% endif %}" data-reveal style="--i: {{ forloop.index0 }}">
-        {%- if it.icon %}{% include icon.html name=it.icon class="svc__icon icon--brand" %}{% endif %}
+        {%- if it.icon contains '.svg' %}{% include url.html url=it.icon %}
+          <span class="icon icon--mask svc__icon icon--brand" style="--icon: url('{{ href }}')" aria-hidden="true"></span>
+        {%- elsif it.icon %}{% include icon.html name=it.icon class="svc__icon icon--brand" %}{% endif %}
         <h3 class="svc__title{% if it.highlight %} svc__title--brand{% endif %}">
           {%- if it.url %}{% include url.html url=it.url %}<a class="svc__link" href="{{ href }}">{{ it.title }}</a>{% else %}{{ it.title }}{% endif -%}
         </h3>
