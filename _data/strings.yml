@@ -6,7 +6,7 @@
 
 # Date shown on notes. Uses Ruby's strftime codes: %-d is the day, %b the short month, %Y the year.
 # Month names always come out in English, so for another language use a numeric format such as "%d/%m/%Y".
-date_format: "%-d %b %Y"
+date_format: "%B %-d, %Y"
 
 # --- Navigation and header ---------------------------------------------------
 skip_link: "Skip to content"      # the link that appears when you press Tab on a page
@@ -36,7 +36,7 @@ next: "Next"
 more_notes: "More notes"          # screen-reader name of the previous/next links
 written_by: "Written by"          # before the author's name
 about_author: "About the author"  # screen-reader name of the author box
-author_bio: "A freelance front-end developer and designer who builds fast, simple websites by hand."
+author_bio: "I served as a land navigation instructor on a search and rescue team. Now I help others learn the skills to find their home."
 say_hello: "Say hello"
 nothing_here: "Nothing here yet."   # a list with no items
 
@@ -46,7 +46,7 @@ status: "Status"                  # label above the status on an event page
 status_upcoming: "Upcoming"        # status tag, green
 status_past: "Past"                # status tag, red
 status_tbd: "TBD"                  # status tag, yellow: date not set yet
-projects: "Projects"              # hidden heading of the projects list
+projects: "Events"                # hidden heading of the events list
 next_project: "Next project"
 client: "Partner"                      # after the name of a project client: "Finaco, Partner"
 year: "Year"

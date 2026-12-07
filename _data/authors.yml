@@ -1,0 +1,7 @@
+# Note about authors. A post names one author with `author: <key>` in its front matter (posts default to ryan; see _config.yml).
+# avatar: a square photo, 104 × 104, shown in the round badge (leave out for initials).
+# url: where "Say hello" goes for this author (leave out for /contact/), e.g. a guest's own site.
+ryan:
+  name: Ryan
+  avatar: /assets/img/people/ryan.webp
+  bio: I served as a land navigation instructor on a search and rescue team. Now I help others learn the skills to find their home.

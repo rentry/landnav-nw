@@ -1,13 +1,13 @@
 ---
 layout: page
 title: Events
-description: Scheduled and past training events, seminars, and other adventures.
+description: Scheduled and past training events, workshops, and other adventures.
 permalink: /events/
 sections:
   - type: page-header
     badge: In the field
     heading: Events
-    text: Upcoming and past training events, seminars, and other notable adventures.
+    text: Upcoming and past training events, seminars, and other notable adventures. We're just getting started, so check back for updates.
   - type: events
     variant: grid
     tone: default

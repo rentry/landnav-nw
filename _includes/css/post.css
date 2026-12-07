@@ -77,5 +77,6 @@
   .post__author .chip { flex: none; background: var(--brand); color: var(--on-brand); }
   .post__initials { font-size: var(--step-0); font-weight: var(--weight-strong); }
   .post__author-name { font-weight: var(--weight-strong); }
+  .post__author .chip img { object-fit: cover; }
   .post__author-text { margin-top: var(--space-3xs); font-size: var(--step--1); color: var(--ink-muted); max-width: 32em; }
 }

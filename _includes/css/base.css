@@ -12,6 +12,7 @@
     font-weight: var(--weight-body);
     line-height: var(--leading-body);
     -webkit-font-smoothing: antialiased;
+    overflow-x: clip; /* Added to keep full-width images from creating a horizontal scrollbar. */
   }
   img, picture, svg, video { display: block; max-width: 100%; height: auto; }
   input, button, textarea, select { font: inherit; color: inherit; }
@@ -79,4 +80,10 @@
     html { scroll-behavior: auto; }
     *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
   }
+}
+
+  /* Full-width image in Markdown: add #full to the image path, e.g. ![Alt text](/assets/img/work/tko-710.webp#full).
+   It breaks out of the centred reading column (notes and event pages) to the full width of the window. */
+@layer utilities {
+  .wrap-narrow.prose img[src$="#full"] { width: 100vw; max-width: none; margin-left: calc(50% - 50vw); border-radius: 0; }
 }

@@ -15,13 +15,13 @@ baseurl: ""
 izar:
   # ── About you ──────────────────────────────────────────────────────────────
   # Your name in the header and footer. The first word is set bold.
-  name: LANDNAV NW
+  name: Ryan Johnson
   # What you do, in a few words. Search engines read it (structured data on the home page).
   role: Land navigation training school and wilderness guide
   email: brentryanjohnson@gmail.com
   address: Beavercreek, Oregon USA
   # Person (one person) or ProfessionalService (a studio). Tells search engines who the site is about.
-  schema_type: Person
+  schema_type: ProfessionalService
 
   # ── Header links ───────────────────────────────────────────────────────────
   # A link is marked as the current page when its url matches the page, when the page sits under it
@@ -40,20 +40,13 @@ izar:
   # ── Profiles ───────────────────────────────────────────────────────────────
   # icon: github | x | linkedin | dribbble | mail. show_in_header: also shows the link in the header.
   social:
-    - label: Twitter
-      icon: x
-      url: https://x.com/
-      show_in_header: true
-    - label: GitHub
-      icon: github
-      url: https://github.com/
+    - label: Bluesky
+      icon: bluesky
+      url: https://bsky.app/profile/landnavnw.bsky.social
       show_in_header: true
     - label: LinkedIn
       icon: linkedin
-      url: https://www.linkedin.com/
-    - label: Dribbble
-      icon: dribbble
-      url: https://dribbble.com/
+      url: https://www.linkedin.com/in/brentryanjohnson/
 
   # ── Footer ─────────────────────────────────────────────────────────────────
   # The closing call to action at the top of the footer, on every page.
@@ -100,7 +93,7 @@ permalink: /notes/:title/
 # on social media (1200 × 630). Set `image:` in a page's front matter to use a different one.
 defaults:
   - scope: { path: "", type: posts }
-    values: { layout: post, css: [post] }
+    values: { layout: post, css: [post], author: ryan }
   - scope: { path: "", type: projects }
     values: { layout: project, css: [project, sections/events], seo: { type: CreativeWork } }
   - scope: { path: "" }
