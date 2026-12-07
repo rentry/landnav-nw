@@ -4,7 +4,6 @@
   heading: Latest events
   note: Perfect solutions for digital experience
   limit: 4
-  items: [lewis, finaco, focus]
   link:
     label: All projects
     url: /events/

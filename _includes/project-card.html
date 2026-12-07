@@ -11,8 +11,8 @@
   <a class="card card--link work-card" href="{{ href }}">
     <div class="work-card__top">
       <h3 class="work-card__title">{{ p.title }}</h3>
-      {%- if p.tags.size > 0 or p.status %}
-      <ul class="tags work-card__tags">{% for t in p.tags %}<li class="tag">{{ t }}</li>{% endfor %}{% include event-status.html status=p.status %}</ul>
+      {%- if p.tags.size > 0 or p.access or p.status %}
+      <ul class="tags work-card__tags">{% for t in p.tags %}<li class="tag">{{ t }}</li>{% endfor %}{% include event-status.html kind='access' value=p.access %}{% include event-status.html status=p.status %}</ul>
       {%- endif %}
     </div>
     {% include image.html image=p.image sizes=include.sizes class="work-card__shot" eager=include.eager %}

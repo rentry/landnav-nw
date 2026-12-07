@@ -86,7 +86,9 @@
   .tag--upcoming { --tag: var(--brand); --on-tag: var(--on-brand); --tag-edge: transparent; }         /* green */
   .tag--past { --tag: var(--mark); --on-tag: var(--on-mark); --tag-edge: transparent; }               /* the logo red */
   .tag--tbd { --tag: var(--highlight); --on-tag: var(--on-highlight); --tag-edge: transparent; }      /* yellow: date not set yet */
-
+  .tag--private { --on-tag: var(--mark-ink); }    /* red text on the grey tag */
+  .tag--public { --on-tag: var(--brand-ink); }    /* green text on the grey tag */
+  
   /* Card: a raised panel with the long soft shadow. */
   .card {
     padding: var(--space-m); background: var(--surface); border-radius: var(--radius-s);

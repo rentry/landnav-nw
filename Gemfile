@@ -9,6 +9,7 @@ gem "base64"
 gem "bigdecimal"
 gem "logger"
 gem "webrick"
+gem "faraday-retry"
 
 platforms :windows, :jruby do
   gem "tzinfo-data"

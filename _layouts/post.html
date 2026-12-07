@@ -6,9 +6,13 @@ layout: default
   and optionally image: { src, widths, width, height, alt, path } for a cover picture (see image.html; `path` is the full-size file used for social sharing).
   Previous and next are the neighbouring posts by date. The JSON-LD article data comes from jekyll-seo-tag (in <head>), so it isn't repeated here.
 {%- endcomment -%}
-{%- comment -%} The author's initials for the round badge: first letter of the first and last word of izar.name. {%- endcomment -%}
-{%- assign name_words = site.izar.name | split: ' ' -%}
+{%- comment -%} The author: `author:` names an entry in _data/authors.yml (posts default to ryan, in _config.yml).
+  A name with no entry still works; with no author at all, it falls back to izar.name. Initials show when there's no avatar. {%- endcomment -%}
+{%- assign who = site.data.authors[page.author] -%}
+{%- assign author_name = who.name | default: page.author | default: site.izar.name -%}
+{%- assign name_words = author_name | split: ' ' -%}
 {%- capture initials %}{{ name_words.first | slice: 0 | upcase }}{% if name_words.size > 1 %}{{ name_words.last | slice: 0 | upcase }}{% endif %}{% endcapture -%}
+{%- assign hello = who.url | default: '/contact/' -%}
 {% include header.html %}
 <main id="main">
   <article class="sec post">
@@ -37,11 +41,11 @@ layout: default
       </nav>
       {%- endif %}
       <aside class="post__author" aria-label="{{ site.data.strings.about_author | default: 'About the author' }}">
-        <span class="chip" style="--chip-size: 3.25rem" aria-hidden="true"><span class="post__initials">{{ initials }}</span></span>
+        <span class="chip" style="--chip-size: 3.25rem" aria-hidden="true">{% if who.avatar %}{% include url.html url=who.avatar %}<img src="{{ href }}" alt="" width="104" height="104" loading="lazy" decoding="async">{% else %}<span class="post__initials">{{ initials }}</span>{% endif %}</span>
         <div>
-          <p class="post__author-name">{{ site.data.strings.written_by | default: 'Written by' }} {{ site.izar.name }}</p>
-          <p class="post__author-text">{{ site.data.strings.author_bio | default: 'A freelance front-end developer and designer who builds fast, simple websites by hand.' }}</p>
-          {%- include url.html url='/contact/' %}
+          <p class="post__author-name">{{ site.data.strings.written_by | default: 'Written by' }} {{ author_name }}</p>
+          <p class="post__author-text">{{ who.bio | default: site.data.strings.author_bio | default: 'A freelance front-end developer and designer who builds fast, simple websites by hand.' }}</p>
+          {%- include url.html url=hello %}
           <a class="cmd" href="{{ href }}">{{ site.data.strings.say_hello | default: 'Say hello' }}</a>
         </div>
       </aside>

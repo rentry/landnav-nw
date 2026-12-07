@@ -1,14 +1,16 @@
 {%- comment -%}
-  An event's status as a coloured tag: status: TBD → <li class="tag tag--tbd">TBD</li>.
-  Pass status=<the event's `status:` front matter>. Any value works; a blank one prints nothing.
-  The word shown comes from _data/strings.yml (status_ plus the value in lowercase, e.g. status_tbd),
-  or the value exactly as you wrote it if there's no string for it.
-  The colour comes from a .tag--<value> rule in ui.css; a status without one shows as a plain tag.
+  One of an event's labelled fields as a tag: status: TBD → <li class="tag tag--tbd">TBD</li>.
+  Pass status=<the event's `status:`>, or kind=access value=<the event's `access:`> (any field works the same way).
+  Any value works; a blank one prints nothing.
+  The word shown comes from _data/strings.yml (the kind, an underscore, then the value in lowercase,
+  e.g. status_tbd or access_private), or the value exactly as you wrote it if there's no string for it.
+  The colour comes from a .tag--<value> rule in ui.css; a value without one shows as a plain tag.
   Must sit inside a <ul class="tags">.
 {%- endcomment -%}
-{%- assign raw = include.status | strip -%}
+{%- assign kind = include.kind | default: 'status' -%}
+{%- assign raw = include.value | default: include.status | strip -%}
 {%- if raw != '' -%}
 {%- assign st = raw | slugify -%}
-{%- assign key = 'status_' | append: st | replace: '-', '_' -%}
+{%- assign key = kind | append: '_' | append: st | replace: '-', '_' -%}
 <li class="tag tag--{{ st }}">{{ site.data.strings[key] | default: raw }}</li>
 {%- endif -%}

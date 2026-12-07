@@ -38,10 +38,11 @@
     /* Mark: secondary (red), the logo red in both modes. The nav bracket, the badge, small dots.
        Lines and fills only, never body text or links. 3:1 against every surface (WCAG 1.4.11). */
     --mark: var(--secondary-600);
+    --mark-ink: light-dark(var(--secondary-700), var(--secondary-300)); /* red text: 4.5:1 on every surface */
     --on-mark: var(--neutral-50); /* text on a red fill, like the logo's red band */
 
     /* Highlight: tertiary stars and marks. Always dark text on it. */
-    --highlight: var(--tertiary-400);
+    --highlight: var(--tertiary-300);
     --on-highlight: var(--neutral-950);
 
     /* Status. Pair colour with an icon or text: mark and danger are both reds. */
@@ -78,6 +79,7 @@
     --brand-ink: var(--neutral-50);
     --brand-ink-hover: #ffffff;
     --mark: var(--neutral-50);
+    --mark-ink: light-dark(var(--secondary-700), var(--secondary-300)); /* red text: 4.5:1 on every surface for accessibility */
     --on-mark: var(--secondary-700);
     --tag: var(--secondary-800);
     --tag-edge: transparent;

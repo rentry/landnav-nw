@@ -5,6 +5,9 @@
   .notes { display: grid; gap: var(--space-l); }
   .notes__foot { display: grid; justify-items: start; }
   .notes__topics { margin: 0; }
+  
+    /* Right under a page header the section needs no extra top space, like the events list. */
+  .sec-page-header + .sec-notes { padding-top: 0; }
 
   /* Tags variant: one block per topic, the heading then its rows. */
   .notes__group { display: grid; gap: var(--space-s); }

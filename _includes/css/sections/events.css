@@ -1,8 +1,8 @@
 /* Works: project cards, staggered (the design) and grid. The card styles are here so the Works page can reuse them. */
 @layer sections {
-  .sec-works { padding-block: var(--section-space); }
+  .sec-events { padding-block: var(--section-space); }
   /* Right under a page header the section needs no extra top space. */
-  .sec-page-header + .sec-works { padding-top: 0; }
+  .sec-page-header + .sec-events { padding-top: 0; }
   .works { display: grid; gap: var(--space-l); }
   .works__head { padding-top: var(--space-xs); }
   .works__more { display: grid; gap: var(--space-l); }
