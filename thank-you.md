@@ -8,7 +8,7 @@ noindex: true
 sections:
   - type: page-header
     heading: Thanks, your message is on its way.
-    text: I'll reply within two working days.
+    text: I'll reply within a week.
 ---
 {% if site.izar.form.provider != 'web3forms' and site.izar.form.provider != 'formspree' %}{{ site.data.strings.demo_notice | default: 'This is the theme demo, so nothing was sent. Thanks for trying the form!' }}
 {% endif %}
