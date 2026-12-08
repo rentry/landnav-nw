@@ -27,13 +27,13 @@ sections:
       height: 764
       alt: A man stands looking up with a compass in hand
     chips:
-      - image: /assets/img/hero/map.svg
+      - image: /assets/img/hero/hand-map.svg
         at: left
         size: m
-      - image: /assets/img/hero/gps.svg
+      - image: /assets/img/hero/hand-gps.svg
         at: top
         size: s
-      - image: /assets/img/hero/compass.svg
+      - image: /assets/img/hero/hand-compass.svg
         at: right
         size: l
   - type: services
