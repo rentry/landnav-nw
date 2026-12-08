@@ -13,7 +13,7 @@ sections:
     eyebrow: Contact
     heading: "Let&#39;s explore together"
     intro: Tell me a little about what you have in mind.
-    availability: Booking projects from January
+    availability: Booking projects from January 2027
     budgets:
     topics:
     note: I usually reply within a week.
