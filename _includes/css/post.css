@@ -49,8 +49,6 @@
   .prose .highlight pre { box-shadow: none; background: none; }
   .prose pre code { padding: 0; background: none; font-size: inherit; }
   .prose pre:focus-visible { outline-offset: 2px; }
-  .prose table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: var(--step--1); }
-  .prose th, .prose td { padding: 0.5em 0.8em; border-bottom: var(--hairline); text-align: left; }
 
   /* Rouge code colours: four existing tokens, so light and dark both work. */
   .highlight .c, .highlight .c1, .highlight .cm, .highlight .cs { color: var(--ink-subtle); font-style: italic; }

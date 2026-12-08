@@ -1,0 +1,14 @@
+<div class="map" id="{{ page.map-id }}"></div>
+
+<script>
+    var {{ page.map-var }} = L.map('{{ page.map-id }}').setView([{{ page.lat }}, {{ page.long }}], {{page.zoom}});
+    var marker = L.marker([{{ page.lat }}, {{ page.long }}]).addTo({{ page.map-var }});
+
+    L.tileLayer('{{ site.data.maptiles.tiles }}', {
+    attribution: '{{ site.data.maptiles.attribution }}',
+	subdomains: 'abcd',
+	maxZoom: {{ site.data.maptiles.max-zoom }}
+    }).addTo({{ page.map-var }});
+
+    marker.bindPopup("<strong>{{ page.popup-title }}</strong><br>{{ page.popup-text }}");
+</script>

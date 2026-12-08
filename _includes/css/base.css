@@ -42,6 +42,13 @@
   .prose { font-family: var(--font-sans); font-size: var(--step-1); line-height: 1.7; }
   .prose > * + * { margin-top: 1.1em; }
   .prose h2, .prose h3 { margin-top: 1.8em; }
+  
+  /* Tables in Markdown: the full width of the text column, one step smaller than the reading text.
+     A very wide table can go inside <div class="table-scroll" markdown="1"> … </div> to scroll sideways on phones. */
+  .prose table { width: 100%; border-collapse: collapse; font-size: var(--step-0); }
+  .prose th, .prose td { padding: 0.5em 0.8em; border-bottom: var(--hairline); text-align: left; vertical-align: top; }
+  .prose th { font-weight: var(--weight-strong); border-bottom-color: var(--line-strong); }
+  .table-scroll { overflow-x: auto; }
 
   :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: var(--radius-xs); }
 
