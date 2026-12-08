@@ -1,0 +1,4 @@
+tiles: https://tile.jawg.io/jawg-light/{z}/{x}/{y}{r}.png?access-token=rNRtD2Pm4RGOHtpamfz2yc2LNlNd594VwMo2VfgcSAp3AygcA8978REdxz0iAGZQ
+attribution: '<a href="https://www.jawg.io?utm_medium=map&utm_source=attribution" target="_blank">&copy; Jawg</a> - <a href="https://www.openstreetmap.org?utm_medium=map-attribution&utm_source=jawg" target="_blank">&copy; OpenStreetMap</a>&nbsp;contributors'
+color: '#B818D9'
+max-zoom: 20

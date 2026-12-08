@@ -88,6 +88,12 @@
   .tag--tbd { --tag: var(--highlight); --on-tag: var(--on-highlight); --tag-edge: transparent; }      /* yellow: date not set yet */
   .tag--private { --on-tag: var(--mark-ink); }    /* red text on the grey tag */
   .tag--public { --on-tag: var(--brand-ink); }    /* green text on the grey tag */
+
+  /* Day length marker: a circle drawn in the text colour, full or half filled, so both are exactly the same size.
+     <span class="day day--full" aria-hidden="true"></span> Full day */
+  .day { display: inline-block; width: 0.75em; height: 0.75em; border: 0.1em solid currentColor; border-radius: var(--radius-round); vertical-align: -0.05em; }
+  .day--full { background: currentColor; }
+  .day--half { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
   
   /* Card: a raised panel with the long soft shadow. */
   .card {
@@ -96,6 +102,17 @@
   }
   .card--link { transition: transform var(--dur) var(--ease-out), box-shadow var(--dur) var(--ease-out); }
   .card--link:hover { transform: translateY(-4px); box-shadow: var(--shadow-l); }
+
+  /* Leaflet map (map.html): Leaflet needs a set height, or the map collapses to nothing.
+     Rounded like the event images (Leaflet clips the tiles to it). isolation keeps Leaflet's controls
+     (z-index 800+) below the sticky header, and stops Safari's tiles poking past the corners while dragging. */
+  .map { height: clamp(18rem, 50vw, 28rem); border-radius: 12px; isolation: isolate; }
+  /* The credit line sits in the bottom-right corner: nudge it inside the curve. */
+  .map .leaflet-control-attribution { margin: 0 6px 6px 0; border-radius: var(--radius-xs); }
+  /* A soft shadow so the pin stands out on busy contour lines. */
+  .map .leaflet-marker-icon { filter: drop-shadow(0 2px 2px rgb(0 0 0 / 0.35)); }
+
+  /* Icon: inline SVG that takes the text colour. Icon in the brand colour: add .icon--brand. */
 
   /* Icon: inline SVG that takes the text colour. Icon in the brand colour: add .icon--brand. */
   .icon { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
