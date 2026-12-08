@@ -1,7 +1,8 @@
 # The official website of LANDNAV NW
 
-![LandNav NW wordmark with topo lines in the background](http://landnavnw.com/assets/img/og.png)
-This website is based on teh Izar theme for Jekyll, a fast, dark, monospace portfolio for front-end developers and designers. Every page is a list of ready-made sections you edit in plain text, and every page is built to score 100 on PageSpeed: one font file, no framework, no jQuery, and only a few lines of JavaScript.
+![LandNav NW wordmark with topo lines in the background](assets/img/og.png)
+
+This website is based on the Izar theme for Jekyll, a fast, dark, monospace portfolio for front-end developers and designers. Every page is a list of ready-made sections you edit in plain text, and every page is built to score 100 on PageSpeed: one font file, no framework, no jQuery, and only a few lines of JavaScript.
 
 **Documentation:** https://tortoizthemes.com/docs/izar/
 **Live demo:** https://izar.tortoizthemes.com · **Section catalogue:** https://izar.tortoizthemes.com/blocks/
