@@ -21,11 +21,11 @@ sections:
       - value: "4"
         label: Years search & rescue volunteer
     image:
-      src: /assets/img/hero/developer
+      src: /assets/img/hero/profile
       widths: [380, 560, 754]
       width: 754
       height: 764
-      alt: Daniel in a grey hoodie, hood up
+      alt: A man stands looking up with a compass in hand
     chips:
       - image: /assets/img/hero/map.svg
         at: left

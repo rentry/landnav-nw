@@ -9,7 +9,7 @@ description: A land navigation training school dedicated to empowering individua
 lang: en
 # Your site's address, with no slash at the end. baseurl: only if the site lives in a sub-folder,
 # e.g. "/portfolio" for username.github.io/portfolio. Otherwise leave it "".
-url: "https://landnav-nw.com"
+url: "https://landnavnw.com"
 baseurl: ""
 
 izar:
