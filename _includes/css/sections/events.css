@@ -15,7 +15,7 @@
   .work-card { display: grid; gap: var(--space-s); padding: var(--space-s); color: inherit; text-decoration: none; }
   .work-card:hover { color: inherit; }
   .work-card__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2xs) var(--space-s); padding: var(--space-3xs) var(--space-3xs) 0; }
-  .work-card__title { font-size: var(--step-1); font-weight: 400; }
+  .work-card__title { font-family: var(font-mono); font-size: var(--step-1); font-weight: 400; }
   .work-card__tags { justify-content: flex-end; margin: 0; }
   /* The demo screenshots have pale pixels in their corners; clipping 3px in, with a rounder corner, hides them. */
   .work-card__shot { display: block; width: 100%; height: auto; clip-path: inset(3px round 12px); }

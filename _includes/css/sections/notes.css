@@ -53,7 +53,7 @@
   .tag__link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 
   .note-card { position: relative; display: grid; align-content: start; gap: var(--space-xs); }
-  .note-card__title { font-size: var(--step-1); }
+  .note-card__title { font-family: var(font-mono); font-size: var(--step-1); }
   .note-card__text { color: var(--ink-muted); font-size: var(--step--1); }
   .note-card__read { margin-top: var(--space-2xs); min-height: 0; justify-self: start; }
   .note-card:hover .note-card__read { color: var(--brand-ink-hover); text-underline-offset: 0.3em; }
