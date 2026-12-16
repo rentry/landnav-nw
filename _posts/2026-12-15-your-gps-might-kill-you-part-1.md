@@ -7,7 +7,7 @@ tags: [GPS, Technology, SAR]
 
 I was already planning a two-part series on the potentially catastrophic short-term and long-term outcomes of excessive reliance on GPS apps when—just a few days ago—a dozen cars with over 30 people [had to be rescued when their GPS apps directed them onto a remote forest road](https://www.oregonlive.com/crime/2026/12/over-30-stranded-including-infant-after-gps-directs-drivers-to-remote-oregon-road-when-snow-shuts-highway.html) here in Oregon.
 
-![]({{ 'assets/img/posts/2026-gps-1.webp' | relative_url }})
+![Screenshot of news website with the tag Public Safety and the headline Over 30 Stranded including infant, after GPS directs drivers to remote Oregon road when snow shuts highway, the article shows Published 14th December 2026, 3:27 p.m., and there's a photo of a Sheriff truck in the snow]({{ 'assets/img/posts/2026-gps-1.webp' | relative_url }})
 <p class="eyebrow">OREGONLIVE/THE OREGONIAN</p>
 
 Now I know what you're thinking, because I occasionally have these thoughts myself..."that would never be me" or "those people are stupid" or "doesn't anybody have common sense anymore?".
