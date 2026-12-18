@@ -23,6 +23,6 @@ But many, many people I know—including my own tech colleagues—use tech in su
 
 ## Changing our relationship to tech
 
-Learning how to navigate with analog tools isn't going to fix this larger societal dependence on tech, but it's a start. Reframing our relationship to tech doesn't mean we refuse to use it (which often isn't an option for working people anyway); it means that we understand it better, and we can adjust our perception and use of it while we begin to exercise some of the innate—but atrophied—parts of our brain that are purpose built to help us navigate our world.
+Learning how to navigate with analog tools isn't going to fix this larger societal dependence on tech, but it's a start. Reframing our relationship to tech doesn't mean we refuse to use it (which often isn't an option for working people anyway); it means that we understand it better, and we can adjust our perception and application of it while we begin to exercise some of the innate—but atrophied—parts of our brain that are purpose built to help us navigate our world.
 
 In part 2, I'll cover some of the long-term health effects of outsourcing navigation to GPS, and why our brains benefit from taking back our ability to navigate our world.
