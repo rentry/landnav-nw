@@ -52,7 +52,7 @@
     {%- endif %}
     {%- if s.certifications.size > 0 %}
     <div class="svc__certs" data-reveal>
-      <h3 class="svc__certs-title">{{ s.certifications_label | default: site.data.strings.certifications | default: 'Certifications' }}</h3>
+      <h3 class="svc__certs-title">{{ s.certifications_label | default: site.data.strings.certifications | default: 'My certifications' }}</h3>
       <ul class="svc__cert-list" role="list">
         {%- for c in s.certifications %}
         <li class="svc__cert"><span class="badge">{{ c.label }}</span>
