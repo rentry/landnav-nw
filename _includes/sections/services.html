@@ -9,6 +9,9 @@
           icon: pen | code | target (or any file in _includes/icons), or a path to a one-colour SVG file
                 (like the hero chips: /assets/img/hero/map.svg), url: optional, the whole card links,
           highlight: true sets the title in secondary color (the design does this on the first card).
+          certifications [{ label, name, url }]: a full-width row under the section, set off by a line.
+                label: the badge (an acronym is fine), name: the full name written under it, url: optional link on the name.
+                certifications_label: the row's heading (default "Certifications").
 {%- endcomment -%}
 {%- assign s = include.section -%}
 {%- assign sid = s.id | default: s.type -%}{%- if include.prefix %}{% assign sid = include.prefix | append: '-' | append: sid %}{% endif -%}
@@ -45,6 +48,17 @@
         {%- if s.text %}<div class="svc__text-body">{{ s.text | markdownify }}</div>{% endif %}
       </div>
       {{ cards }}
+    </div>
+    {%- endif %}
+    {%- if s.certifications.size > 0 %}
+    <div class="svc__certs" data-reveal>
+      <h3 class="svc__certs-title">{{ s.certifications_label | default: site.data.strings.certifications | default: 'Certifications' }}</h3>
+      <ul class="svc__cert-list" role="list">
+        {%- for c in s.certifications %}
+        <li class="svc__cert"><span class="badge">{{ c.label }}</span>
+          {%- if c.name %}<span class="svc__cert-name">{% if c.url %}{% include url.html url=c.url %}<a href="{{ href }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</span>{% endif %}</li>
+        {%- endfor %}
+      </ul>
     </div>
     {%- endif %}
   </div>
