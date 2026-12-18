@@ -52,7 +52,7 @@ sections:
       - label: FEMA ICS
         name: FEMA Incident Command System (ICS 100, 200, 700)
       - label: GIS
-        name: Graduate Certificate Geographic Information Science
+        name: Graduate Certificate – Geographic Information Science
     items:
       - title: Map
         text: The foundational tool of land nav. I'll show you how to read different types of maps, understand datums, coordinate systems, and topography, determine your position, interpret legends and scales, and more.
