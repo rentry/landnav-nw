@@ -44,6 +44,15 @@ sections:
     lead: I served as a land navigation instructor on a search and rescue team. Now I'm offering my training to you.
     text: |
       Technology has taken over so much our lives, we're more likely to <em>be</em> tracked than follow a track of our own. I want to help people change that by reconnecting with our shared, ancestral ability to navigate independently with a few simple tools. Bringing my experience as a search and rescue instructor, I'll show you how to find your way when your screen goes dark. Although my approach emphasizes the use of analog tools, I have nearly 20 years of experience teaching GPS navigation to a variety of age groups, and I hold a graduate certificate in Geographic Information Science from Oregon State University. I can help you take advantage of GPS without becoming dependent on it.
+    certifications:
+      - label: OSSA SAR
+        name: Oregon State Sheriffs' Association Search and Rescue (Type 2)
+      - label: CPR
+        name: First Aid, CPR, AED  
+      - label: FEMA ICS
+        name: FEMA Incident Command System (ICS 100, 200, 700)
+      - label: WFR
+        name: Wilderness First Responder  
     items:
       - title: Map
         text: The foundational tool of land nav. I'll show you how to read different types of maps, understand datums, coordinate systems, and topography, determine your position, interpret legends and scales, and more.
