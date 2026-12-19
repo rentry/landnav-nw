@@ -145,4 +145,14 @@ sections:
           - org: Semplice
             award: Best Showcase
             project: Focus
+  - type: notes
+    hidden: true
+    variant: list
+    tone: secondary
+    heading: Field notes
+    note: Latest from the trail
+    limit: 3
+    link:
+      label: All notes
+      url: /notes/          
 ---
