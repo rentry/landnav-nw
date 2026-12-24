@@ -1,6 +1,7 @@
 ---
 title: "Your GPS might kill you (part 1)"
 description: "Over 30 people, and infant among them, were recently stranded in Oregon after GPS directed multiple drivers onto a remote forest service road. It's just the latest incident of 'misguided' reliance on GPS apps."
+image: /assets/img/posts/2026-gps-1.webp
 date: 2026-12-15
 tags: [GPS, Technology, SAR]
 ---

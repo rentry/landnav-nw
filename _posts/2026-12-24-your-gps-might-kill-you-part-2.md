@@ -1,6 +1,7 @@
 ---
 title: "Your GPS might kill you (part 2)"
 description: "It turns out that outsourcing our daily wayfinding to GPS has surprising long-term health impacts. Our brains are evolutionarily designed to help us navigate our world, and when we fail to exercise our brain in this way, science points to unfortunate outcomes."
+image: /assets/img/posts/2026-gps-2.webp
 date: 2026-12-24
 tags: [GPS, Technology, Health]
 ---
